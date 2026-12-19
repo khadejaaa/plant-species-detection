@@ -1,0 +1,62 @@
+Apprentissage {'dandelion': 603, 'daisy': 410, 'tulips': 491, 'sunflowers': 455, 'roses': 427} Tailles [2386, 623, 661]
+Epoch 1/5
+75/75 - 20s - 270ms/step - accuracy: 0.5105 - loss: 1.2689 - val_accuracy: 0.2456 - val_loss: 1.7646
+Epoch 2/5
+75/75 - 17s - 224ms/step - accuracy: 0.5817 - loss: 1.0757 - val_accuracy: 0.2456 - val_loss: 2.0054
+Epoch 3/5
+75/75 - 23s - 306ms/step - accuracy: 0.6106 - loss: 1.0157 - val_accuracy: 0.2456 - val_loss: 2.0158
+Epoch 4/5
+75/75 - 15s - 198ms/step - accuracy: 0.6383 - loss: 0.9750 - val_accuracy: 0.2504 - val_loss: 1.9791
+Epoch 5/5
+75/75 - 16s - 210ms/step - accuracy: 0.6442 - loss: 0.9394 - val_accuracy: 0.3660 - val_loss: 1.5078
+Epoch 1/4
+75/75 - 27s - 356ms/step - accuracy: 0.6148 - loss: 1.0241 - val_accuracy: 0.7881 - val_loss: 0.5533
+Epoch 2/4
+75/75 - 20s - 271ms/step - accuracy: 0.8064 - loss: 0.5571 - val_accuracy: 0.8379 - val_loss: 0.4479
+Epoch 3/4
+75/75 - 20s - 270ms/step - accuracy: 0.8261 - loss: 0.4745 - val_accuracy: 0.8587 - val_loss: 0.4081
+Epoch 4/4
+75/75 - 22s - 290ms/step - accuracy: 0.8470 - loss: 0.4281 - val_accuracy: 0.8716 - val_loss: 0.3874
+Epoch 1/3
+75/75 - 34s - 449ms/step - accuracy: 0.8282 - loss: 0.4685 - val_accuracy: 0.8780 - val_loss: 0.3504
+Epoch 2/3
+75/75 - 27s - 360ms/step - accuracy: 0.8977 - loss: 0.2946 - val_accuracy: 0.8844 - val_loss: 0.3472
+Epoch 3/3
+75/75 - 24s - 325ms/step - accuracy: 0.9225 - loss: 0.2165 - val_accuracy: 0.8973 - val_loss: 0.3031
+baseline_cnn
+[[136   6   0   0   0]
+ [ 69  44   0   0   1]
+ [107   9   6   0  44]
+ [116   4   0   2   1]
+ [ 73   7   0   0  36]]
+              precision    recall  f1-score   support
+
+   dandelion      0.271     0.958     0.423       142
+       daisy      0.629     0.386     0.478       114
+      tulips      1.000     0.036     0.070       166
+  sunflowers      1.000     0.016     0.032       123
+       roses      0.439     0.310     0.364       116
+
+    accuracy                          0.339       661
+   macro avg      0.668     0.341     0.273       661
+weighted avg      0.681     0.339     0.261       661
+
+mobilenet_v2
+[[129   7   2   3   1]
+ [  1 109   1   2   1]
+ [  0   4 143   7  12]
+ [  0   2   1 120   0]
+ [  0   1   6   2 107]]
+              precision    recall  f1-score   support
+
+   dandelion      0.992     0.908     0.949       142
+       daisy      0.886     0.956     0.920       114
+      tulips      0.935     0.861     0.897       166
+  sunflowers      0.896     0.976     0.934       123
+       roses      0.884     0.922     0.903       116
+
+    accuracy                          0.920       661
+   macro avg      0.919     0.925     0.920       661
+weighted avg      0.923     0.920     0.920       661
+
+Modèle retenu mobilenet_v2
